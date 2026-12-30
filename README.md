@@ -1,15 +1,10 @@
-# Teknomevo Landing Page — Branded
+# teknomevo.com
 
-Bu sürüm kullanıcının gerçek Teknomevo görsel kimliğiyle güncellenmiştir.
+GitHub Pages ile yayınlanan statik site. Derleme adımı yoktur.
 
-Dosyalar:
-- index.html
-- style.css
-- script.js
-- favicon.ico
-- logo-orange.jpg
-- logo-black.jpg
-- logo-white.jpg
-- brand-background.png
+- `index.html`: Teknomevo ana sayfası (FileM, myRandevu, iletişim)
+- `filem/index.html`: FileM tanıtımı
+- `filem/gizlilik.html`, `filem/destek.html`: adresleri uygulamada yazılıdır, değiştirilmemeli
+- `style.css`, `fonts/`, `img/`: ortak stil, yazı tipi (Schibsted Grotesk, SIL OFL 1.1) ve görseller
 
-GitHub Pages reposunun kök dizinine yükleyin.
+FileM metinleri onaylı App Store metinlerine dayanır. "Find Beyond Files." çevrilmez.

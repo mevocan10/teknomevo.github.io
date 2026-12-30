@@ -1,265 +1,98 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0a0a0b" />
-  <meta name="description" content="Teknomevo — Bilgisayar bileşenleri, ağ ürünleri, depolama, akıllı ev ve teknoloji ürünleri. Güvenilir pazaryerlerinden alışveriş yapın." />
-  <title>Teknomevo — Teknoloji, doğru yerde.</title>
-
-  <link rel="icon" href="favicon.ico" sizes="any" />
-  <link rel="shortcut icon" href="favicon.ico" />
-  <link rel="apple-touch-icon" href="logo-orange.jpg" />
-
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teknomevo | Uygulama geliştirme</title>
+<meta name="description" content="Teknomevo, Mac, iPhone ve iPad için dosya arama uygulaması FileM'i ve randevu uygulaması myRandevu'yu geliştiriyor.">
+<meta name="theme-color" content="#ff914d">
+<link rel="canonical" href="https://www.teknomevo.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Teknomevo">
+<meta property="og:description" content="FileM ve myRandevu uygulamalarının geliştiricisi.">
+<meta property="og:url" content="https://www.teknomevo.com/">
+<meta property="og:image" content="https://www.teknomevo.com/logo-orange.jpg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="logo-orange.jpg">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-  <div class="noise"></div>
+<header class="orange">
+  <a class="brand" href="index.html"><img src="img/teknomevo.png" alt="" width="46" height="46">teknomevo</a>
+  <nav aria-label="Ana menü"><a href="filem/index.html">FileM</a><a href="#myrandevu">myRandevu</a><a href="#iletisim">İletişim</a></nav>
+</header>
+<main>
+<section class="band orange intro">
+  <div class="text">
+    <h1>Günlük işleri kolaylaştıran uygulamalar geliştiriyoruz</h1>
+    <p class="lead">Teknomevo, Ankara'da yazılım geliştiriyor. İki uygulama üzerinde çalışıyoruz: dosyalarını bulman için FileM, bakım randevuların için myRandevu.</p>
+  </div>
+  <div class="shots">
+    <img class="mac" src="img/filem-mac.webp" width="2000" height="1179" alt="FileM'in Mac ekranı: 5 MB'tan büyük PDF dosyaları listeleniyor">
+    <img class="phone" src="img/filem-iphone.webp" width="780" height="1695" alt="FileM'in iPhone ekranı: rapor aramasının sonuçları">
+  </div>
+</section>
 
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="Teknomevo ana sayfa">
-      <img src="logo-orange.jpg" alt="" class="header-logo" />
-      <span class="brand-word">tekno<b>mevo</b></span>
-    </a>
-
-    <nav class="nav-links" aria-label="Ana navigasyon">
-      <a href="#magazalar">Mağazalar</a>
-      <a href="#kategoriler">Kategoriler</a>
-      <a href="#neden">Teknomevo</a>
-    </nav>
-
-    <a class="nav-cta" href="#magazalar">Alışverişe başla</a>
-  </header>
-
-  <main id="top">
-    <section class="hero section">
-      <div class="hero-copy">
-        <div class="pill"><span></span> Teknoloji • Donanım • Akıllı Yaşam</div>
-
-        <h1>
-          Teknoloji,<br />
-          <span>doğru yerde.</span>
-        </h1>
-
-        <p class="hero-lead">
-          Bilgisayar bileşenlerinden ağ ürünlerine, depolamadan akıllı ev çözümlerine kadar
-          seçili teknoloji ürünlerini güvenilir pazaryerleri üzerinden sunuyoruz.
-        </p>
-
-        <div class="hero-actions">
-          <a class="button primary" href="#magazalar">Mağazalara git</a>
-          <a class="button ghost" href="#kategoriler">Neler satıyoruz?</a>
-        </div>
-
-        <div class="trust-row">
-          <div><strong>Çoklu kanal</strong><span>4+ pazaryeri</span></div>
-          <div><strong>Teknoloji odaklı</strong><span>seçili ürünler</span></div>
-          <div><strong>Türkiye geneli</strong><span>online satış</span></div>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="hero-brand-bg" aria-hidden="true"></div>
-        <div class="orange-glow"></div>
-
-        <div class="logo-showcase">
-          <div class="logo-panel main-logo-panel">
-            <img src="logo-black.jpg" alt="Teknomevo" />
-          </div>
-
-          <div class="mini-logo-card light-card">
-            <img src="logo-white.jpg" alt="" />
-          </div>
-
-          <div class="mini-logo-card orange-card">
-            <img src="logo-orange.jpg" alt="" />
-          </div>
-        </div>
-
-        <div class="floating-badge badge-one">✓ Güvenilir pazaryerleri</div>
-        <div class="floating-badge badge-two">⚡ Teknoloji odaklı</div>
-      </div>
-    </section>
-
-    <section class="ticker" aria-hidden="true">
-      <div class="ticker-track">
-        <span>DONANIM</span><i>✦</i><span>DEPOLAMA</span><i>✦</i><span>AĞ ÜRÜNLERİ</span><i>✦</i>
-        <span>AKILLI EV</span><i>✦</i><span>ÇEVRE BİRİMLERİ</span><i>✦</i><span>OYUNCU EKİPMANLARI</span><i>✦</i>
-        <span>DONANIM</span><i>✦</i><span>DEPOLAMA</span><i>✦</i><span>AĞ ÜRÜNLERİ</span><i>✦</i>
-        <span>AKILLI EV</span><i>✦</i><span>ÇEVRE BİRİMLERİ</span><i>✦</i><span>OYUNCU EKİPMANLARI</span><i>✦</i>
-      </div>
-    </section>
-
-    <section class="section marketplace-section" id="magazalar">
-      <div class="section-heading">
-        <p class="kicker">01 / SATIŞ KANALLARI</p>
-        <h2>Tercih ettiğin pazaryerinden<br /><span>Teknomevo’ya ulaş.</span></h2>
-        <p class="section-copy">
-          Alışveriş yaptığın platformu seç. Teknomevo mağazasına doğrudan yönlen.
-        </p>
-      </div>
-
-      <div class="market-grid">
-        <a class="market-card hb" href="https://www.hepsiburada.com/magaza/teknomevo?tab=allproducts" target="_blank" rel="noopener">
-          <div class="market-top">
-            <span class="market-badge">HEPSİBURADA</span>
-            <span class="arrow">↗</span>
-          </div>
-          <h3>Hepsiburada</h3>
-          <p>Teknomevo mağazasındaki tüm ürünleri görüntüle.</p>
-          <span class="market-link">Mağazaya git</span>
-        </a>
-
-        <a class="market-card ty" href="https://www.trendyol.com/sr?mid=1028377&os=1" target="_blank" rel="noopener">
-          <div class="market-top">
-            <span class="market-badge">TRENDYOL</span>
-            <span class="arrow">↗</span>
-          </div>
-          <h3>Trendyol</h3>
-          <p>Teknomevo satıcılı ürünleri keşfet ve alışverişe devam et.</p>
-          <span class="market-link">Mağazaya git</span>
-        </a>
-
-        <a class="market-card n11" href="https://www.n11.com/magaza/teknomevo" target="_blank" rel="noopener">
-          <div class="market-top">
-            <span class="market-badge">N11</span>
-            <span class="arrow">↗</span>
-          </div>
-          <h3>n11</h3>
-          <p>n11 üzerindeki Teknomevo mağazasını doğrudan aç.</p>
-          <span class="market-link">Mağazaya git</span>
-        </a>
-
-        <a class="market-card teknosa" href="https://www.teknosa.com/magaza/teknomevo" target="_blank" rel="noopener">
-          <div class="market-top">
-            <span class="market-badge">TEKNOSA</span>
-            <span class="arrow">↗</span>
-          </div>
-          <h3>Teknosa</h3>
-          <p>Teknosa pazaryerindeki Teknomevo ürünlerini görüntüle.</p>
-          <span class="market-link">Mağazaya git</span>
-        </a>
-      </div>
-
-      <a class="media-strip" href="https://www.mediamarkt.com.tr/tr/product/_philips-spt6307w-38-kablosuz-klavye-ve-mouse-seti-beyaz-181205030.html" target="_blank" rel="noopener">
-        <div class="media-icon">M</div>
-        <div class="media-copy">
-          <small>MEDIAMARKT’TA DA VARIZ</small>
-          <strong>Philips SPT6307W/38 Kablosuz Klavye & Mouse Seti</strong>
-          <span>Ürünü MediaMarkt’ta görüntüle</span>
-        </div>
-        <span class="arrow large">↗</span>
-      </a>
-    </section>
-
-    <section class="section categories-section" id="kategoriler">
-      <div class="section-heading compact">
-        <p class="kicker">02 / ÜRÜN DÜNYASI</p>
-        <h2>Günlük kullanımdan performansa.<br /><span>Teknolojinin birçok alanı.</span></h2>
-      </div>
-
-      <div class="category-grid">
-        <article class="category-card large">
-          <div>
-            <span class="mini-label">BİLGİSAYAR DONANIMI</span>
-            <h3>Sistemin için doğru bileşenler.</h3>
-            <p>Ekran kartı, SSD, RAM, kasa, güç kaynağı ve daha fazlası.</p>
-          </div>
-          <div class="gpu-visual">
-            <div class="fan f1"></div>
-            <div class="fan f2"></div>
-            <span>PERFORMANCE</span>
-          </div>
-        </article>
-
-        <article class="category-card">
-          <div class="cat-icon">⌁</div>
-          <h3>Ağ ürünleri</h3>
-          <p>Router, menzil genişletici ve bağlantı çözümleri.</p>
-        </article>
-
-        <article class="category-card">
-          <div class="cat-icon">◫</div>
-          <h3>Depolama</h3>
-          <p>SSD, NVMe, USB bellek, hafıza kartı ve harici diskler.</p>
-        </article>
-
-        <article class="category-card">
-          <div class="cat-icon">⌂</div>
-          <h3>Akıllı ev</h3>
-          <p>Kamera, sensör, priz ve akıllı yaşam çözümleri.</p>
-        </article>
-
-        <article class="category-card">
-          <div class="cat-icon">⌨</div>
-          <h3>Çevre birimleri</h3>
-          <p>Klavye, mouse, kulaklık ve günlük kullanım aksesuarları.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section why-section" id="neden">
-      <div class="why-panel">
-        <div class="why-copy">
-          <p class="kicker">03 / TEKNOMEVO</p>
-          <h2>Teknoloji alışverişini<br /><span>daha sade hale getiriyoruz.</span></h2>
-          <p>
-            Teknomevo, farklı pazaryerlerinde teknoloji ürünlerini müşterilerle buluşturan
-            Ankara merkezli bir teknoloji mağazasıdır. Burada ürün listelemek yerine,
-            alışveriş yaptığın güvenilir platforma seni doğrudan yönlendiriyoruz.
-          </p>
-        </div>
-
-        <div class="why-list">
-          <div><span>01</span><p><b>Tek noktadan erişim</b><small>Tüm satış kanallarımıza tek sayfadan ulaş.</small></p></div>
-          <div><span>02</span><p><b>Güvenilir platformlar</b><small>Alışverişini tercih ettiğin pazaryerinde tamamla.</small></p></div>
-          <div><span>03</span><p><b>Teknoloji odaklı ürün gamı</b><small>Bilgisayar, ağ, depolama ve akıllı yaşam ürünleri.</small></p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section identity-section">
-      <div class="identity-panel">
-        <img src="brand-background.png" alt="" class="identity-bg" />
-        <div class="identity-overlay"></div>
-        <div class="identity-content">
-          <img src="logo-orange.jpg" alt="Teknomevo logosu" />
-          <div>
-            <p class="kicker">WE ARE TEKNOMEVO</p>
-            <h2>Teknolojiyi<br/><span>bizim gibi yaşayanlara.</span></h2>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section cta-section">
-      <div class="cta-inner">
-        <img src="logo-orange.jpg" alt="" class="cta-logo" />
-        <p class="kicker">TEKNOMEVO</p>
-        <h2>Alışverişe hazırsan,<br /><span>mağazanı seç.</span></h2>
-        <a class="button primary" href="#magazalar">Satış kanallarını görüntüle</a>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <a class="brand footer-brand" href="#top">
-      <img src="logo-orange.jpg" alt="" class="header-logo" />
-      <span class="brand-word">tekno<b>mevo</b></span>
-    </a>
-
-    <p>Teknoloji ürünlerinde çoklu pazaryeri deneyimi.</p>
-
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Teknomevo. Tüm hakları saklıdır.</span>
-      <div>
-        <a href="#magazalar">Mağazalar</a>
-        <a href="#kategoriler">Kategoriler</a>
-        <a href="#neden">Hakkımızda</a>
-      </div>
+<section class="band" id="filem">
+  <div class="split">
+    <div class="stack">
+      <div class="app-name"><img src="img/filem-simge.webp" alt="" width="72" height="72"><h2>FileM</h2></div>
+      <p><span class="status">Yayına hazırlanıyor</span></p>
+      <p class="lead">Adının bir parçasını yaz, dosyan listede çıksın. Hangi klasöre koyduğunu hatırlaman gerekmez.</p>
+      <div class="actions"><a class="button" href="filem/index.html">FileM'i incele</a></div>
     </div>
-  </footer>
+    <ul class="ticks lead">
+      <li>PDF, Word, Excel ve PowerPoint dosyalarının içinde de arar</li>
+      <li>Türe, boyuta ve tarihe göre süzer</li>
+      <li>Hesap istemez, veri toplamaz</li>
+      <li>Mac, iPhone ve iPad'de çalışır</li>
+    </ul>
+  </div>
+</section>
 
-  <script src="script.js"></script>
+<section class="band night" id="myrandevu">
+  <div class="split">
+    <div class="stack">
+      <h2>myRandevu</h2>
+      <p><span class="status">Geliştirme aşamasında</span></p>
+      <p class="lead">Berber, kuaför ve bakım randevusunu telefonla aramadan al. İşletmeyi bul, boş saati seç, randevunu oluştur.</p>
+      <p>İşletmeler için randevu takvimi, hizmet ve süre yönetimi, çalışma saatleri ve müşteri randevu geçmişi tek yerde olacak.</p>
+      <div class="actions"><a class="button warm" href="https://myrandevu.tr">myrandevu.tr'ye git</a></div>
+    </div>
+    <div class="booking">
+      <h3>Örnek Berber, bugün</h3>
+      <ul>
+        <li><b>17:30</b><span>Saç ve sakal</span><span>Dolu</span></li>
+        <li><b>18:30</b><span>Saç kesimi</span><span>Boş</span></li>
+        <li class="mine"><b>19:30</b><span>Saç kesimi</span><span>Randevun hazır</span></li>
+      </ul>
+      <p class="note">Temsili görünüm</p>
+    </div>
+  </div>
+</section>
+
+<section class="band orange contact" id="iletisim">
+  <h2>Bize yaz</h2>
+  <div>
+    <h3>Teknomevo ve FileM</h3>
+    <p><a class="mail" href="mailto:ticari@teknomevo.com">ticari@teknomevo.com</a></p>
+  </div>
+  <div>
+    <h3>myRandevu</h3>
+    <p><a class="mail" href="mailto:destek@teknomevo.com">destek@teknomevo.com</a></p>
+  </div>
+  <div>
+    <h3>Pazaryeri siparişleri</h3>
+    <p>Teknomevo 31 Aralık 2026 itibarıyla pazaryerlerinde satış yapmıyor. Önceki siparişlerin için ticari@teknomevo.com adresine yazabilirsin.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <a class="brand" href="index.html"><img src="img/teknomevo.png" alt="" width="46" height="46">teknomevo</a>
+  <a href="filem/index.html">FileM</a>
+  <a href="https://myrandevu.tr">myRandevu</a>
+  <a href="filem/gizlilik.html">FileM gizlilik</a>
+  <a href="filem/destek.html">FileM destek</a>
+</footer>
 </body>
 </html>
